@@ -1,5 +1,7 @@
 # Machine Learning
-1. ### linear regression
+1. ### *Linear regression**
+***
+
 Helpers
 * Line equation
 * Quadratic function
