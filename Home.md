@@ -12,6 +12,9 @@ There are several types of ML algorithms but most common are:
 Others: Semi-supervised learning, Reinforcement learning, recommender systems.
 
 ![supervised_unsupervised](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/supervised_unsupervised.png)
+![machine_learning_category](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/machine_learning_category.png)
+
+***
 
 ### Supervised Learning
 Supervised learning is where you have input variables (x) and an output variable (Y) and you use an algorithm to learn the mapping function from the input to the output.
@@ -37,5 +40,8 @@ Some popular examples of supervised machine learning algorithms are:
 * Linear regression for regression problems.
 * Random forest for classification and regression problems.
 * Support vector machines for classification problems.
+
+
+***
 
 ### Unsupervised Learning
