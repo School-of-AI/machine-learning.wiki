@@ -54,8 +54,10 @@ These are called unsupervised learning because unlike supervised learning above 
 
 Unsupervised learning problems can be further grouped into clustering and association problems.
 
-* Clustering: A clustering problem is where you want to discover the inherent groupings in the data, such as grouping customers by purchasing behavior.
-* Association:  An association rule learning problem is where you want to discover rules that describe large portions of your data, such as people that buy X also tend to buy Y.
+* **Clustering**: A clustering problem is where you want to discover the inherent groupings in the data, such as grouping customers by purchasing behavior.
+
+![unsupervised-clustering](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/unsupervised-clustering.png)
+* **Association**:  An association rule learning problem is where you want to discover rules that describe large portions of your data, such as people that buy X also tend to buy Y.
 
 Some popular examples of unsupervised learning algorithms are:
 
