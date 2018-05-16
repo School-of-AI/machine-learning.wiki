@@ -25,6 +25,7 @@ It is called supervised learning because the process of an algorithm learning fr
 Supervised learning problems can be further grouped into regression and classification problems.
 
 * **Classification**: A classification problem is when the output variable is a category, such as “red” or “blue” or “disease” and “no disease”.
+
 ![classification](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/classification.jpg)
 * **Regression**: A regression problem is when the output variable is a real value, such as “dollars” or “weight”.
 ![supervised_linear_regression.png](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/supervised_linear_regression.png)
