@@ -29,7 +29,7 @@ Supervised learning problems can be further grouped into regression and classifi
 
 * **Classification**: A classification problem is when the output variable is a category, such as “red” or “blue” or “disease” and “no disease”.
 
-![classification](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/classification.jpg)
+![linear_classification](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/machine-learning-linear-classification.jpg)
 * **Regression**: A regression problem is when the output variable is a real value, such as “dollars” or “weight”.
 ![supervised_linear_regression.png](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/supervised_linear_regression.png)
 
