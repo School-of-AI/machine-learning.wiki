@@ -12,7 +12,7 @@ There are several types of ML algorithms but most common are:
 Others: Semi-supervised learning, Reinforcement learning, recommender systems.
 
 ![supervised_unsupervised](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/supervised_unsupervised.png)
-![machine_learning_category](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/machine_learning_category.png)
+![machine_learning_algorithms](https://github.com/School-of-AI/machine-learning/blob/master/wiki/images/home/machine-learning-algorithms.jpg)
 
 ***
 
